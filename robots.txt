@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://smp.yu-ching.com/sitemap.xml
